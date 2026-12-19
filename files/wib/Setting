@@ -31,9 +31,9 @@ while true; do
             wget https://raw.githubusercontent.com/gorontaloku/debian/main/files/wib/Hermoso_Rc
             wget https://raw.githubusercontent.com/gorontaloku/debian/main/files/wib/conkyrc_time
 
-            #cd "$ROOTFS/usr/share/conky_theme/macos-lock"
-            #rm -f lockscreen.py
-            #wget https://raw.githubusercontent.com/gorontaloku/debian/main/files/lockscreen.py
+            cd "$ROOTFS/usr/share/conky_theme/macos-lock"
+            rm -f lockscreen.py
+            wget https://raw.githubusercontent.com/gorontaloku/debian/main/files/lockscreen.py
             
             echo "Done!"
             read -p "Tekan enter untuk kembali..."
